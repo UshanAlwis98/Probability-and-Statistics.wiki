@@ -4,9 +4,22 @@
   <img src="https://readme-typing-svg.herokuapp.com?color=%23FFD700&size=32&center=true&vCenter=true&width=600&height=50&lines=Probability+and+Statistics;Data+Driven+Decision+Making;Mathematics+for+Insights" alt="Headline" />
 </div>
 
+<p align="center" style="display: flex; justify-content: center; gap: 20px;">
+ <a href="https://ibb.co/KxHYTWjs">
+   <img src="https://i.ibb.co/YBG6Hh7d/Significant-Figures-by-Ushan.jpg" alt="Significant-Figures-by-Ushan" border="0">
+ </a>
+</p>
+
+
 ---
 
 ### 🎓 **About This Wiki**
+
+<div align="center">
+  <a href="https://t.me/voko_aleksey">
+    <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="220" alt="giphy">
+  </a>
+</div>
 
 Welcome to the **Probability and Statistics Wiki**, a structured knowledge space designed to support learners and practitioners in mastering data-driven decision-making concepts.  
 Each lesson is crafted to explain theory, provide examples, and connect statistical concepts to real-world data applications.
