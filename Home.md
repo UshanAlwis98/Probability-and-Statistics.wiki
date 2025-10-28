@@ -17,21 +17,22 @@ Each lesson is crafted to explain theory, provide examples, and connect statisti
 
 | 🏷️ Lesson | 📖 Lesson Title | 🔗 Wiki Page |
 |------------|----------------|--------------|
-| 🟡 Lesson 1 | Probability Concepts | [View Lesson 1](./Lesson-1---Probability-Concepts) |
-| 🟡 Lesson 2 | Random Variables and Probability Distributions | [View Lesson 2](./Lesson-2---Random-Variables-and-Probability-Distributions) |
-| 🟡 Lesson 3 | Continuous Random Variables and the Normal Distribution | [View Lesson 3](./Lesson-3---Continuous-Random-Variables-and-the-Normal-Distribution) |
-| 🟡 Lesson 4 | Introduction to Statistics | [View Lesson 4](./Lesson-4---Introduction-to-Statistics) |
-| 🟡 Lesson 5 | Organizing and Visualizing Data | [View Lesson 5](./Lesson-5---Organizing-and-Visualizing-Data) |
-| 🟡 Lesson 6 | Descriptive Statistics | [View Lesson 6](./Lesson-6---Descriptive-Statistics) |
-| 🟡 Lesson 7 | Sampling and the Sampling Distribution | [View Lesson 7](./Lesson-7---Sampling-and-the-Sampling-Distribution) |
-| 🟡 Lesson 8 | Interval Estimation | [View Lesson 8](./Lesson-8---Interval-Estimation) |
-| 🟡 Lesson 9 | Hypothesis Testing | [View Lesson 9](./Lesson-9---Hypothesis-Testing) |
-| 🟡 Lesson 10 | Two-Sample Tests | [View Lesson 10](./Lesson-10---Two-Sample-Tests) |
-| 🟡 Lesson 11 | ANOVA | [View Lesson 11](./Lesson-11---ANOVA) |
-| 🟡 Lesson 12 | Chi-Square Tests and Non-Parametric Tests | [View Lesson 12](./Lesson-12---Chi-Square-Tests-and-Non-Parametric-Tests) |
-| 🟡 Lesson 13 | Correlation | [View Lesson 13](./Lesson-13---Correlation) |
-| 🟡 Lesson 14 | Simple Linear Regression | [View Lesson 14](./Lesson-14---Simple-Linear-Regression) |
-| 🟡 Lesson 15 | Applications | [View Lesson 15](./Lesson-15---Applications) |
+| 🟡 Lesson 1 | Probability Concepts | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-1---Probability-Concepts) |
+| 🟡 Lesson 2 | Random Variables and Probability Distributions | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-2---Random-Variables-and-Probability-Distributions) |
+| 🟡 Lesson 3 | Continuous Random Variables and the Normal Distribution | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-3---Continuous-Random-Variables-and-the-Normal-Distribution) |
+| 🟡 Lesson 4 | Introduction to Statistics | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-4---Introduction-to-Statistics) |
+| 🟡 Lesson 5 | Organizing and Visualizing Data | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-5---Organizing-and-Visualizing-Data) |
+| 🟡 Lesson 6 | Descriptive Statistics | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-6---Descriptive-Statistics) |
+| 🟡 Lesson 7 | Sampling and the Sampling Distribution | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-7---Sampling-and-the-Sampling-Distribution) |
+| 🟡 Lesson 8 | Interval Estimation | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-8---Interval-Estimation) |
+| 🟡 Lesson 9 | Hypothesis Testing | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-9---Hypothesis-Testing) |
+| 🟡 Lesson 10 | Two-Sample Tests | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-10---Two-Sample-Tests) |
+| 🟡 Lesson 11 | ANOVA | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-11---ANOVA) |
+| 🟡 Lesson 12 | Chi-Square Tests and Non-Parametric Tests | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-12---Chi-Square-Tests-and-Non-Parametric-Tests) |
+| 🟡 Lesson 13 | Correlation | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-13---Correlation) |
+| 🟡 Lesson 14 | Simple Linear Regression | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-14---Simple-Linear-Regression) |
+| 🟡 Lesson 15 | Applications | [![Open PDF](https://img.shields.io/badge/Open%20PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Lesson-15---Applications) |
+
 
 ---
 
