@@ -71,3 +71,11 @@
 - Counting rule 03  
 - Counting rule 04  
 - Counting rule 05  
+
+---
+
+## 📄 Download Resource
+
+[![Probability Concepts I (LMS Questions)](https://img.shields.io/badge/📘_Download_PDF-Probability_Concepts_I_(LMS_Questions)-blue)](./Probability_Concepts_I_LMS_Questions.pdf)
+
+
