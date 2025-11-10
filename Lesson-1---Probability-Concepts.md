@@ -76,7 +76,7 @@
 
 ## 📄 Download Resource
 
-[![Probability Concepts I (LMS Questions)](https://img.shields.io/badge/📘_Download_PDF-Probability_Concepts_I_(LMS_Questions)-blue)](https://github.com/Ushan Alwis Github/Probability-and-Statistics/blob/main/Probability_Concepts.pdf?raw=true)
+[![Probability Concepts I (LMS Questions)](https://img.shields.io/badge/📘_Download_PDF-Probability_Concepts_I_(LMS_Questions)-blue)](https://github.com/UshanAlwis98/Probability-and-Statistics/blob/main/Probability_Concepts.pdf?raw=true)
 
 
 
